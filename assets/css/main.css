@@ -26,6 +26,21 @@ footer .theme-by {
   display: block;
 }
 
+.goat > svg {
+  display: block;
+  width: min(100%, 30rem);
+  height: auto;
+  margin-inline: auto;
+  font-size: 13px;
+  stroke-width: 0.75;
+}
+
+.goat svg polygon {
+  transform-box: fill-box;
+  transform-origin: center;
+  scale: 0.5;
+}
+
 .katex {
   font-size: 1em;
 }
