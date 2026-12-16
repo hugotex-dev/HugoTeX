@@ -26,6 +26,41 @@ footer .theme-by {
   display: block;
 }
 
+.goat > svg {
+  display: block;
+  width: min(100%, 30rem);
+  height: auto;
+  margin-inline: auto;
+  font-size: 13px;
+  stroke-width: 0.75;
+}
+
+.goat svg polygon {
+  transform-box: fill-box;
+  transform-origin: center;
+  scale: 0.5;
+}
+
+.katex {
+  font-size: 1em;
+}
+
+.katex .katex-base {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+  width: min-content;
+}
+
+.katex .katex-strut {
+  display: inline-block;
+}
+
+.katex .sqrt > .katex-root {
+  margin-left: 0.2777777778em;
+  margin-right: -0.5555555556em;
+}
+
 .chroma-switch .highlight.chroma-dark {
   display: none;
 }
